@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+# Large or licensed inputs: do not commit
+data/roorkee_planet_rgb_5m.tif
+data/roorkee_classified_final_5m.tif
+data/roorkee_confidence_final_5m.tif
+data/valid_mask_5m_v2.npy
+data/rf_final.joblib
+# Generated outputs
+results/*
+!results/.gitkeep

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AI-Based Identification of Green Spaces and Their Optimization for Urban Heat Mitigation: a Roorkee case study using Planet imagery and Landsat surface temperature"
+type: software
+date-released: 2026-10-31
+license: MIT
+authors:
+  - family-names: Meena
+    given-names: Rahul Kumar
+  - family-names: Muradya
+    given-names: Rajat
+  - family-names: Rajpurohit
+    given-names: Ravindra Singh
+  - family-names: Yadav
+    given-names: Rishabh
+  - family-names: Rauta
+    given-names: Ritesh
+  - family-names: Garg
+    given-names: Ronit
